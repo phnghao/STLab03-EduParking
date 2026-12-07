@@ -1,0 +1,48 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[31m [ 94%]
+[0m[32m.[0m[31mF[0m[31mF[0m[31mF[0m[31m                                                                     [100%][0m
+=================================== FAILURES ===================================
+[1m[31mE   assert 2 == 1[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_functions.py[0m:75: assert 2 == 1
+[1m[31mE   assert 3 == 2[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_functions.py[0m:75: assert 3 == 2
+[1m[31mE   assert True is False[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:67: assert True is False
+[1m[31mE   Failed: DID NOT RAISE ValueError[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:72: Failed: DID NOT RAISE ValueError
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = <parking_app.ParkingLot object at 0x7a1488407c80>.occupied[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7a1488407c80> = <test_parking_lot.TestReq09AlreadyInside object at 0x7a148838fa70>.lot[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:142: assert 2 == 1
+[1m[31mE   assert 9000 == 7000[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:174: assert 9000 == 7000
+[1m[31mE   assert 30000 == 20000[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:191: assert 30000 == 20000
+[1m[31mE   assert 5000 == 55000[0m
+[1m[31m     +  where 5000 = <parking_app.ParkingLot object at 0x7a1488245ca0>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7a1488245ca0> = <test_parking_lot.TestReq12LostTicket object at 0x7a1488357860>.lot[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:228: assert 5000 == 55000
+[1m[31mE   assert 25000 == 75000[0m
+[1m[31m     +  where 25000 = <parking_app.ParkingLot object at 0x7a1488245d00>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7a1488245d00> = <test_parking_lot.TestReq12LostTicket object at 0x7a14883b03e0>.lot[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:238: assert 25000 == 75000
+[1m[31mE   assert 200000 == 250000[0m
+[1m[31m     +  where 200000 = <parking_app.ParkingLot object at 0x7a1488246210>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7a1488246210> = <test_parking_lot.TestReq12LostTicket object at 0x7a14883b0680>.lot[0m
+[1m[31m/home/phnghao/projects/STLAB03/test_parking_lot.py[0m:246: assert 200000 == 250000
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.13-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///home/phnghao/projects/STLAB03/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m test_parking_functions.py::[1mTestReq02ParkedHours::test_edge_exact_minute_boundaries[time_out3-1][0m - assert 2 == 1
+[31mFAILED[0m test_parking_functions.py::[1mTestReq02ParkedHours::test_edge_exact_minute_boundaries[time_out5-2][0m - assert 3 == 2
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnterAndNotAllowed::test_edge_debt_around_limit[100000-False][0m - assert True is False
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnterAndNotAllowed::test_edge_debt_at_limit_check_in_raises_and_keeps_state[0m - Failed: DID NOT RAISE ValueError
+[31mFAILED[0m test_parking_lot.py::[1mTestReq09AlreadyInside::test_negative_already_inside_keeps_occupied_and_state_unchanged[0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq10CheckOut::test_positive_revenue_accumulates_across_check_outs[0m - assert 9000 == 7000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq10CheckOut::test_edge_car_exact_120_minutes_charges_two_hours[0m - assert 30000 == 20000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_revenue[0m - assert 5000 == 55000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_accumulates_with_previous_revenue[0m - assert 25000 == 75000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_with_capped_car_fee[0m - assert 200000 == 250000
+[31m[31m[1m10 failed[0m, [32m66 passed[0m[31m in 0.19s[0m[0m
